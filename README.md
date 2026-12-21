@@ -13,16 +13,16 @@ Opens at http://localhost:8501.
 ## Flow
 
 1. **Choose sectors** (multi-select; Power & Energy + Pharmaceuticals & Healthcare are defaults)
-2. **Sector performance table** — avg 1Y return, best 1Y return, best stock, avg score per sector
-3. **Full ranked table** — all stocks with their sector, ranked by composite score (or any single metric)
-4. **Click a row** → drill-down panel shows:
-   - Sector rank badge (e.g. #3 / 10)
-   - "Why this stock over the others?" — metric-by-metric peer comparison
-   - KPIs: 1Y Return, Revenue YoY, Earnings YoY, Op. Margin, Debt % of MCap, P/E
-   - 🏰 Moat & competitive advantage (rule-based signals + curated franchise notes)
-   - 📰 Recent company news headlines
-   - 📋 Expandable full research notes (fundamentals, risk flags, verdict)
-5. **📝 Stock notes** — expandable notes for every stock in the list, no selection needed
+2. **📋 Table & Notes tab**
+   - Sector performance table — avg 1Y return, best 1Y return, best stock, avg score per sector
+   - Full ranked table — all stocks with their sector, ranked by composite score (or any single metric)
+   - Click a row → drill-down: sector rank badge, "why over others" peer comparison, KPIs (1Y Return, Revenue YoY, Earnings YoY, Op. Margin, Debt % of MCap, P/E), 🏰 moat, 📰 news, 📋 expandable research notes
+   - 📝 Stock notes — expandable notes for every stock, no selection needed
+3. **📊 Charts tab** (updates with your sector/metric selections)
+   - Valuation vs Performance scatter — X/Y metrics selectable, bubble size = composite score, colored by sector
+   - Composite score & 1Y return bar charts per stock
+   - Sector avg return & avg score bars
+   - Top-3 per sector quality radar (return, ROE, margin, P/E, debt)
 
 ## Files
 
